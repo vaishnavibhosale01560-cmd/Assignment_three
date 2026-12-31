@@ -1,6 +1,3 @@
-# Online-Learning-Management-System
-Online Learning Management System using Agile methodology, MoSCoW prioritisation, sprint planning, and MVP development.
-
 # Online Learning Management System (LMS)
 
 ## 1. Problem Statement
